@@ -1,0 +1,6 @@
+interface:
+  display_name: "新项目多智能体编排器 / Project Agent Bootstrap"
+  short_description: "自动规划、分配并审查新项目多智能体协作全流程"
+  default_prompt: "使用 $project-agent-bootstrap 自动启动当前项目：评估风险、分配子智能体并审查真实运行结果。"
+policy:
+  allow_implicit_invocation: true

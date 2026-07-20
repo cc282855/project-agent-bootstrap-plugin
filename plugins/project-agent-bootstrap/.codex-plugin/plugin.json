@@ -1,0 +1,37 @@
+{
+  "name": "project-agent-bootstrap",
+  "version": "1.0.0+codex.20260713104649",
+  "description": "\u65b0\u9879\u76ee\u591a\u667a\u80fd\u4f53\u7f16\u6392\u5668\uff1a\u81ea\u52a8\u89c4\u5212\u3001\u5206\u914d\u5e76\u5ba1\u67e5 Codex \u5b50\u667a\u80fd\u4f53\u3002",
+  "author": {
+    "name": "ZTY",
+    "email": "zhangzxc159357@gmail.com",
+    "url": "https://github.com/cc282855"
+  },
+  "homepage": "https://github.com/cc282855/project-agent-bootstrap-plugin",
+  "repository": "https://github.com/cc282855/project-agent-bootstrap-plugin",
+  "skills": "./skills/",
+  "keywords": [
+    "codex",
+    "multi-agent",
+    "project-planning",
+    "subagents",
+    "audit"
+  ],
+  "interface": {
+    "displayName": "\u65b0\u9879\u76ee\u591a\u667a\u80fd\u4f53\u7f16\u6392\u5668 / Project Agent Bootstrap",
+    "shortDescription": "\u81ea\u52a8\u89c4\u5212\u3001\u5206\u914d\u5e76\u5ba1\u67e5\u65b0\u9879\u76ee\u5b50\u667a\u80fd\u4f53",
+    "longDescription": "\u4e3a\u65b0\u9879\u76ee\u8bc6\u522b\u98ce\u9669\uff0c\u751f\u6210\u5206\u9636\u6bb5\u534f\u4f5c\u8ba1\u5212\uff0c\u5b9e\u9645\u542f\u52a8\u5b50\u667a\u80fd\u4f53\uff0c\u5e76\u4ee5\u771f\u5b9e\u7ebf\u7a0b\u3001\u6743\u9650\u3001\u547d\u4ee4\u548c\u5de5\u4f5c\u533a\u8bc1\u636e\u5ba1\u67e5\u6bcf\u4e00\u9636\u6bb5\u3002",
+    "developerName": "ZTY",
+    "websiteURL": "https://github.com/cc282855/project-agent-bootstrap-plugin",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "\u4f7f\u7528 $project-agent-bootstrap \u81ea\u52a8\u542f\u52a8\u5f53\u524d\u9879\u76ee\u5e76\u5206\u914d\u5b50\u667a\u80fd\u4f53\u3002",
+      "\u4f7f\u7528 $project-agent-bootstrap \u53ea\u4e3a\u5f53\u524d\u9879\u76ee\u5236\u5b9a\u591a\u667a\u80fd\u4f53\u8ba1\u5212\u3002",
+      "\u4f7f\u7528 $project-agent-bootstrap \u5ba1\u67e5\u5f53\u524d\u9879\u76ee\u7684\u5b50\u667a\u80fd\u4f53\u8fd0\u884c\u7ed3\u679c\u3002"
+    ]
+  }
+}
